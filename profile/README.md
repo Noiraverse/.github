@@ -1,20 +1,20 @@
 # Noiraverse
 
-This is the home of Noira, the language for games and apps, and of the tools and the game engine around it. Everything here is open source and in early development, so things can still change.
+This is the home of Noira, a general-purpose programming language made for AI first, and of the tools and the game engine around it. Everything here is open source and in early development, so things can still change.
 
 ## Projects
 
 | Project | What it is |
 |---|---|
-| [Noira](https://github.com/Noiraverse/Noira) | The programming language. It checks, runs and builds games and programs on Windows, Linux and Mac, and its compiler is written in Noira. |
-| [Noi](https://github.com/Noiraverse/Noi) | The package and environment manager. It makes and runs apps with the exact Noira version and libraries that each one needs. |
-| [Noice](https://github.com/Noiraverse/Noice) | Windows, buttons and drawing for programs in Noira. Its first widgets work, on Windows so far. |
+| [Noira](https://github.com/Noiraverse/Noira) | The programming language. You can write command-line tools and games in it for Windows, Linux and Mac, and its compiler is written in Noira. |
+| [Noi](https://github.com/Noiraverse/Noi) | The package and environment manager. It makes and runs apps and games with the exact Noira version and libraries that each one needs. |
+| [Noice](https://github.com/Noiraverse/Noice) | Windows, buttons and drawing for programs in Noira. Its first widgets work on Windows, Linux and Mac. |
 | [NoirEngine](https://github.com/Noiraverse/NoirEngine) | The game engine, for 2D and 3D games on Windows, the web and Android. It is written in Rust, and you can write a game's rules in Noira. |
 | [noira-vscode](https://github.com/Noiraverse/noira-vscode) | The VS Code extension, with colors, error checking and a play button. |
 
 ## Start here
 
-- To see what the language looks like, read [Noira's README](https://github.com/Noiraverse/Noira#readme) and its [example games](https://github.com/Noiraverse/Noira/tree/main/examples).
+- To see what the language looks like, read [Noira's README](https://github.com/Noiraverse/Noira#readme) and its [examples](https://github.com/Noiraverse/Noira/tree/main/examples).
 - To make an app, start with [Noi](https://github.com/Noiraverse/Noi#readme).
 - To make a game with a window, pictures and sound, follow [NoirEngine's quick start](https://github.com/Noiraverse/NoirEngine#quick-start).
 
