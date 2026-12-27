@@ -4,11 +4,11 @@ Version 1, 27 December 2026
 
 This is for the Noiraverse projects under the PolyForm Noncommercial license, such as Task Radar and Norizon Taskbar. Those under Apache 2.0, such as Noira and Noice, don't need it.
 
-In short: you keep the copyright of what you contribute. Khoa D. Vo, founder of NoirMoon, may use, change, sublicense and sell it under any license, including paid ones. It also stays available under the license that the project had when you sent it. You confirm that the work is yours to give. This summary is only a help, and the text below is what counts.
+In short: you keep the copyright of what you contribute. Khoa D. Vo may use, change, sublicense and sell it under any license, including paid ones. It also stays available under the license that the project had when you sent it. You confirm that the work is yours to give. This summary is only a help, and the text below is what counts.
 
 ---
 
-Thank you for your interest in contributing to the source-available Noiraverse projects of Khoa D. Vo, founder of NoirMoon ("We" or "Us").
+Thank you for your interest in contributing to the source-available Noiraverse projects of Khoa D. Vo ("We" or "Us").
 
 This contributor agreement ("Agreement") documents the rights granted by contributors to Us. To make this document effective, please sign it and send it to Us by mail, email, fax, or electronic submission, following the instructions at [How to sign](#how-to-sign). This is a legally binding document, so please read it carefully before agreeing to it. The Agreement may cover more than one software project managed by Us.
 
@@ -84,7 +84,7 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL YOU BE LIABL
 
 **You:** the person whose GitHub account opened the pull request
 
-**Us:** Khoa D. Vo, founder of NoirMoon (https://github.com/kynthesis)
+**Us:** Khoa D. Vo (https://github.com/kynthesis)
 
 ---
 
