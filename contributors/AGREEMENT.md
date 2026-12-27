@@ -82,7 +82,7 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL YOU BE LIABL
 
 6.5 If any provision of this Agreement is found void and unenforceable, such provision will be replaced to the extent possible with a provision that comes closest to the meaning of the original provision and which is enforceable. The terms and conditions set forth in this Agreement shall apply notwithstanding any failure of essential purpose of this Agreement or any limited remedy to the maximum extent possible under law.
 
-**You:** the person named in your line in [signed.md](signed.md)
+**You:** the person whose GitHub account opened the pull request
 
 **Us:** Khoa D. Vo (https://github.com/kynthesis)
 
@@ -90,15 +90,15 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL YOU BE LIABL
 
 ## How to sign
 
-You sign once, for all the projects it covers.
+Tick the box "I agree to version 1 of the contributor agreement" in the description of your pull request. It's there when you open one. If it's missing, add this line yourself:
 
-1. [Open signed.md](https://github.com/Noiraverse/.github/edit/main/contributors/signed.md) while you are signed in to GitHub. GitHub offers to make a copy for you.
-2. Add your line at the end of the list: `- @your-github-name | Your name | 2026-12-31 | I agree to version 1 of the contributor agreement`
-3. Open a pull request with it, from the same GitHub account.
+```
+- [x] I agree to version 1 of the contributor agreement
+```
 
-You have signed once the pull request is merged. The list is public and stays in the history of this repository, so don't add an address or anything else to it.
+That's your signature for this pull request. An automatic check turns green once the box is ticked, and when the pull request is merged, a comment records that you agreed.
 
-If you are under 18, a parent or guardian has to sign. If you have an employer, ask them to approve the agreement first. Companies can't sign this version, so please open an issue in the project if one wants to contribute.
+If you are under 18, a parent or guardian has to agree too, so please say in the pull request that they do. If you have an employer, ask them to approve the agreement first. Companies can't sign this version, so please open an issue in the project if one wants to contribute.
 
 ## Work of others
 
