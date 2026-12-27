@@ -2,7 +2,7 @@
 
 Version 1, 27 December 2026
 
-This is for the Noiraverse projects under the PolyForm Noncommercial license, such as Task Radar and Norizon Taskbar. Those under Apache 2.0, such as Noira and Noice, don't need it.
+This is for the Noiraverse projects under the PolyForm Noncommercial license, such as Norizon Task Manager and Norizon Taskbar. Those under Apache 2.0, such as Noira and Noice, don't need it.
 
 In short: you keep the copyright of what you contribute. Khoa D. Vo may use, change, sublicense and sell it under any license, including paid ones. It also stays available under the license that the project had when you sent it. You confirm that the work is yours to give. This summary is only a help, and the text below is what counts.
 

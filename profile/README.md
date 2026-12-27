@@ -1,6 +1,6 @@
 # Noiraverse
 
-This is the home of Noira, a general-purpose programming language made for AI first, and of the tools and the game engine around it. The projects below are open source and in early development, so things can still change. The apps we make with them, such as Task Radar, are source-available for noncommercial use.
+This is the home of Noira, a general-purpose programming language made for AI first, and of the tools and the game engine around it. The projects below are open source and in early development, so things can still change. The apps we make with them, such as Norizon Task Manager, are source-available for noncommercial use.
 
 ## Projects
 
