@@ -22,6 +22,8 @@ This is the home of Noira, a general-purpose programming language made for AI fi
 
 Anyone can open an issue or a pull request in any of these projects. [Khoa](https://github.com/kynthesis) decides what goes in. Before you start on something big, open an issue about it first.
 
+For the source-available apps, you also sign a [contributor agreement](https://github.com/Noiraverse/.github/blob/main/contributors/AGREEMENT.md) once. You keep your copyright, and Khoa may sell your work as part of the apps.
+
 Some good places to begin:
 
 - Try an example. If something breaks or an error message confuses you, open an issue in that project.
