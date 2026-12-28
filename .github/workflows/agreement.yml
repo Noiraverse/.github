@@ -21,7 +21,7 @@ jobs:
           if printf '%s\n' "$BODY" | grep -qE '^[[:space:]]*[-*] \[[xX]\] I agree to version 1 of the \[?contributor agreement'; then
             echo "The author agreed to version 1 of the contributor agreement."
           else
-            echo "::error::Please tick the contributor agreement in the description of the pull request. How: https://github.com/Noiraverse/.github/blob/main/contributors/AGREEMENT.md#how-to-sign"
+            echo "::error::Please tick the contributor agreement in the description of the pull request. How: https://github.com/kynthesis/.github/blob/main/contributors/AGREEMENT.md#how-to-sign"
             exit 1
           fi
       - name: Record it
@@ -31,4 +31,4 @@ jobs:
           GH_REPO: ${{ github.repository }}
           NUMBER: ${{ github.event.pull_request.number }}
           AUTHOR: ${{ github.event.pull_request.user.login }}
-        run: gh pr comment "$NUMBER" --body "$AUTHOR agreed to version 1 of the [contributor agreement](https://github.com/Noiraverse/.github/blob/main/contributors/AGREEMENT.md) in the description of this pull request."
+        run: gh pr comment "$NUMBER" --body "$AUTHOR agreed to version 1 of the [contributor agreement](https://github.com/kynthesis/.github/blob/main/contributors/AGREEMENT.md) in the description of this pull request."
