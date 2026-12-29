@@ -1,4 +1,6 @@
-# Noiraverse
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nolygon/.github/main/assets/logo/nolygon_logo_transparent.png"><img src="https://raw.githubusercontent.com/Nolygon/.github/main/assets/logo/nolygon_logo_transparent_for_light.png" alt="Nolygon logo: a cream cat inside a grey polygon crest" width="320"></picture></p>
+
+# Nolygon
 
 This is the home of Noira, a general-purpose programming language made for AI first, and of the tools and the game engine around it. The projects below are open source and in early development, so things can still change. The apps we make with them, such as Norizon Task Manager, are source-available for noncommercial use.
 
@@ -33,4 +35,4 @@ Some good places to begin:
 
 ## Who makes it
 
-Noiraverse is made by [NoirMoon](https://noirmoon.com), the studio that started these projects, and contributors. If they are useful to you, you can [sponsor their development on GitHub](https://github.com/sponsors/kynthesis).
+Nolygon is made by [NoirMoon](https://noirmoon.com), the studio that started these projects, and contributors. If they are useful to you, you can [sponsor their development on GitHub](https://github.com/sponsors/kynthesis).
